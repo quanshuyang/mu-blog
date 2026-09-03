@@ -43,7 +43,7 @@ highlight:
   hljs: false
 
 index_generator:
-  path: ""
+  path: blog
   per_page: 10
   order_by: -date
 
